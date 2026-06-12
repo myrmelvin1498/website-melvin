@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>M Personal Training — Melvin Meyer, Berlin</title>
+<meta name="description" content="M Personal Training: 1:1 Personal Training in Berlin (WD Space) für Kraftaufbau, Fettabbau, funktionelles Training und Ausdauer mit Melvin Meyer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script>
+  (function () {
+    var saved = localStorage.getItem("theme");
+    var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    document.documentElement.setAttribute("data-theme", theme);
+  })();
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+<header class="site-header" id="top">
+  <div class="bar">
+    <a class="brand" href="#top">
+      <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true">
+        <path d="M8 38 L8 10 L24 26 L40 10 L40 38" />
+      </svg>
+      <span class="brand__word">M Personal Training<span>Melvin Meyer · Berlin</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Hauptnavigation">
+      <a href="#training">Training</a>
+      <a href="#ablauf">Ablauf</a>
+      <a href="#studio">Studio</a>
+      <a href="#stimmen">Stimmen</a>
+      <a href="#buchen">Buchen</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Hell-/Dunkelmodus umschalten">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
+      <a class="btn btn--small" href="#buchen">Termin buchen</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Menü öffnen">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile Navigation">
+    <a href="#training">Training</a>
+    <a href="#ablauf">Ablauf</a>
+    <a href="#studio">Studio</a>
+    <a href="#stimmen">Stimmen</a>
+    <a href="#buchen">Buchen</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__grid">
+      <div class="hero__text">
+        <p class="eyebrow">1:1 Personal Training — Berlin</p>
+        <h1 class="hero__title">Dein Training. <em>Mein Antrieb.</em></h1>
+        <p class="hero__lead">
+          Personal Training für Kraftaufbau, Fettabbau, funktionelles Training und
+          Ausdauer — individuell geplant, ehrlich begleitet, im privaten WD&nbsp;Space
+          Studio in Berlin.
+        </p>
+        <div class="hero__actions">
+          <a class="btn" href="#buchen">Termin buchen</a>
+          <a class="btn btn--ghost" href="#training">Trainingsbereiche ↓</a>
+        </div>
+        <div class="hero__badges">
+          <span class="badge">DE / EN Coaching</span>
+          <span class="badge">WD Space Studio</span>
+          <span class="badge">Berlin Marathon Finisher</span>
+        </div>
+      </div>
+      <div class="hero__media">
+        <div class="hero__photo">
+          <img src="assets/img/melvin-studio.jpg" alt="Melvin Meyer, Personal Trainer, im WD Space Studio in Berlin" loading="eager"
+               onerror="this.style.display='none'">
+          <div class="hero__photo-fallback">Foto folgt<br>assets/img/melvin-studio.jpg</div>
+          <div class="hero__chip">
+            <div class="stat-chip">
+              <span class="stat-chip__label">Fokus</span>
+              <span class="stat-chip__value">Kraft &amp; Athletik</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-chip__label">Standort</span>
+              <span class="stat-chip__value">Berlin</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FACTS STRIP -->
+  <section class="facts" aria-label="Eckdaten">
+    <div class="facts__track">
+      <div class="facts__row">
+        <span>1:1&nbsp;COACHING</span>
+        <span>·</span>
+        <span>WD&nbsp;SPACE,&nbsp;BERLIN</span>
+        <span>·</span>
+        <span>DE&nbsp;/&nbsp;EN</span>
+        <span>·</span>
+        <span>BERLIN&nbsp;MARATHON&nbsp;FINISHER</span>
+        <span>·</span>
+        <span>MO–SA,&nbsp;8–19&nbsp;UHR</span>
+        <span>·</span>
+        <span>TERMIN&nbsp;NACH&nbsp;VEREINBARUNG</span>
+        <span>·</span>
+      </div>
+      <div class="facts__row" aria-hidden="true">
+        <span>1:1&nbsp;COACHING</span>
+        <span>·</span>
+        <span>WD&nbsp;SPACE,&nbsp;BERLIN</span>
+        <span>·</span>
+        <span>DE&nbsp;/&nbsp;EN</span>
+        <span>·</span>
+        <span>BERLIN&nbsp;MARATHON&nbsp;FINISHER</span>
+        <span>·</span>
+        <span>MO–SA,&nbsp;8–19&nbsp;UHR</span>
+        <span>·</span>
+        <span>TERMIN&nbsp;NACH&nbsp;VEREINBARUNG</span>
+        <span>·</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="ueber">
+    <div class="container about__grid">
+      <div class="about__media">
+        <img src="assets/img/melvin-marathon.jpg" alt="Melvin Meyer nach dem Berlin-Marathon vor dem Brandenburger Tor" loading="lazy"
+             onerror="this.style.display='none'">
+        <div class="hero__photo-fallback">Foto folgt<br>assets/img/melvin-marathon.jpg</div>
+        <div class="hero__chip">
+          <div class="stat-chip">
+            <span class="stat-chip__label">Berlin Marathon</span>
+            <span class="stat-chip__value">Finisher</span>
+          </div>
+          <div class="stat-chip">
+            <span class="stat-chip__label">Antrieb</span>
+            <span class="stat-chip__value">Eigene Erfahrung</span>
+          </div>
+        </div>
+      </div>
+      <div class="about__body">
+        <p class="eyebrow">Über mich</p>
+        <h2 class="section-title">Training mit Substanz.</h2>
+        <p>
+          Ich bin Melvin Meyer, Personal Trainer in Berlin — mit klarem Fokus auf
+          Kraftaufbau, Fettabbau, funktionelles Training und Ausdauer. Mein Ansatz:
+          eine ehrliche Bestandsaufnahme, ein Plan, der zu deinem Alltag passt, und
+          konsequente Begleitung bei jeder einzelnen Session.
+        </p>
+        <p>
+          Was mich von vielen Trainern unterscheidet: Ich verlange nichts von dir,
+          was ich nicht selbst lebe. Ob schwere Sätze im WD&nbsp;Space oder 42,2&nbsp;km
+          durch Berlin beim Marathon — ich teste meine Methoden zuerst an mir
+          selbst, bevor sie Teil deines Plans werden. Coaching auf Deutsch und
+          Englisch.
+        </p>
+        <p class="pull-quote">
+          „Fortschritt entsteht nicht durch Zufall, sondern durch einen Plan, der
+          zu dir passt — und durch jemanden, der dranbleibt.“
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAININGSBEREICHE -->
+  <section class="domains" id="training">
+    <div class="container">
+      <p class="eyebrow">Trainingsbereiche</p>
+      <h2 class="section-title">Vier Ziele. Ein System.</h2>
+
+      <div class="domains__grid">
+        <div class="domain">
+          <div class="domain__head">
+            <h3>Krafttraining &amp; Muskelaufbau</h3>
+            <span class="domain__tag">Hypertrophie · Kraft · Technik</span>
+          </div>
+          <p class="domain__desc">
+            Vom ersten Hantelkontakt bis zur nächsten Bestleistung: solide Technik
+            an den Grundübungen, progressive Belastungssteigerung und ein Plan,
+            der mit dir wächst.
+          </p>
+          <ul class="domain__points">
+            <li>Technikaufbau bei Kniebeuge, Kreuzheben &amp; Co.</li>
+            <li>Strukturierte Progression über Wochen &amp; Monate</li>
+            <li>Individuelle Splits — auch bei wenig Zeit</li>
+          </ul>
+        </div>
+
+        <div class="domain">
+          <div class="domain__head">
+            <h3>Gewichtsreduktion &amp; Fettabbau</h3>
+            <span class="domain__tag">Körperkomposition · Alltag</span>
+          </div>
+          <p class="domain__desc">
+            Nachhaltige Veränderung statt Crash-Diät: Krafttraining als Basis, ein
+            Ernährungsrahmen für deinen Alltag und realistische Routinen statt
+            starrer Regeln.
+          </p>
+          <ul class="domain__points">
+            <li>Trainingsplan mit Fokus auf Muskelerhalt</li>
+            <li>Ernährungsrahmen statt starrer Diätpläne</li>
+            <li>Fortschrittskontrolle über Maße &amp; Kraftwerte</li>
+          </ul>
+        </div>
+
+        <div class="domain">
+          <div class="domain__head">
+            <h3>Funktionelles Training</h3>
+            <span class="domain__tag">Beweglichkeit · Stabilität</span>
+          </div>
+          <p class="domain__desc">
+            Bewegungsmuster, die im Alltag und Sport wirklich zählen — für mehr
+            Stabilität, Koordination und spürbar weniger Verschleiß.
+          </p>
+          <ul class="domain__points">
+            <li>Mobility- &amp; Stabilitätsarbeit</li>
+            <li>Ganzkörperliche Bewegungsmuster</li>
+            <li>Vorbeugung typischer Überlastungen</li>
+          </ul>
+        </div>
+
+        <div class="domain">
+          <div class="domain__head">
+            <h3>Athletik &amp; Ausdauer</h3>
+            <span class="domain__tag">Kondition · Lauftraining</span>
+          </div>
+          <p class="domain__desc">
+            Für alle, die schneller, ausdauernder und belastbarer werden wollen —
+            von der ersten 5-km-Runde bis zur Marathonvorbereitung.
+          </p>
+          <ul class="domain__points">
+            <li>Strukturierte Lauf- &amp; Konditionspläne</li>
+            <li>Periodisierung für Wettkämpfe</li>
+            <li>Kombination aus Kraft- &amp; Ausdauertraining</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABLAUF -->
+  <section class="process" id="ablauf">
+    <div class="container">
+      <p class="eyebrow">Ablauf</p>
+      <h2 class="section-title">Von der Anfrage zur ersten Session</h2>
+
+      <ol class="process__list">
+        <li class="process__item">
+          <span class="process__num">01</span>
+          <div>
+            <h3>Kennenlernen</h3>
+            <p>Kostenloses Erstgespräch (30 Min) — im WD&nbsp;Space oder per Video.
+            Wir klären Ziele, Trainingshistorie und ob die Zusammenarbeit passt.</p>
+          </div>
+        </li>
+        <li class="process__item">
+          <span class="process__num">02</span>
+          <div>
+            <h3>Bestandsaufnahme</h3>
+            <p>Bewegungsanalyse, Kraft- und Ausdauerstatus, gesundheitliche
+            Vorgeschichte. Die Basis für einen Plan, der zu deinem Körper passt.</p>
+          </div>
+        </li>
+        <li class="process__item">
+          <span class="process__num">03</span>
+          <div>
+            <h3>Plan</h3>
+            <p>Individuelles Trainingsprogramm mit klarer Struktur sowie ein
+            realistischer Ernährungsrahmen für deinen Alltag.</p>
+          </div>
+        </li>
+        <li class="process__item">
+          <span class="process__num">04</span>
+          <div>
+            <h3>Training</h3>
+            <p>1:1 Sessions im WD&nbsp;Space — Technikfeedback in Echtzeit,
+            angepasste Intensität, volle Aufmerksamkeit.</p>
+          </div>
+        </li>
+        <li class="process__item">
+          <span class="process__num">05</span>
+          <div>
+            <h3>Re-Check &amp; Anpassung</h3>
+            <p>Alle 6–8 Wochen: Werte messen, Plan anpassen, nächste Stufe
+            definieren.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- STUDIO -->
+  <section class="studio" id="studio">
+    <div class="container studio__grid">
+      <div class="studio__text">
+        <p class="eyebrow">Das Studio</p>
+        <h2 class="section-title">WD Space — dein privater Trainingsraum</h2>
+        <p>
+          Trainiert wird im WD&nbsp;Space in Berlin — ruhig, gut ausgestattet und
+          ohne Wartezeiten an den Geräten. Volle Konzentration auf dich und dein
+          Training.
+        </p>
+        <ul class="studio__list">
+          <li><span>Hantelbereich</span> — olympische Hantelsätze für Kraftaufbau</li>
+          <li><span>Plattformen</span> — Kniebeuge, Kreuzheben, Bankdrücken</li>
+          <li><span>Functional-Area</span> — Sled, Kettlebells, Bänder, Ringe</li>
+          <li><span>Recovery-Ecke</span> — Mobility-Tools, Foam Roller, Bänke</li>
+        </ul>
+        <p class="studio__note">
+          Adresse: Goerdelerdamm 1, 13627 Berlin. Parkmöglichkeiten direkt vor Ort.
+        </p>
+      </div>
+      <div class="studio__plan" aria-hidden="true">
+        <svg viewBox="0 0 400 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schematischer Grundriss des Studios">
+          <rect x="8" y="8" width="384" height="304" fill="none" stroke="currentColor" stroke-width="1.5" class="plan-accent"/>
+          <line x1="8" y1="170" x2="240" y2="170" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"/>
+          <line x1="240" y1="8" x2="240" y2="312" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"/>
+          <text x="28" y="40" class="plan-label">KRAFTBEREICH</text>
+          <rect x="28" y="56" width="60" height="100" fill="none" stroke="currentColor" stroke-width="1"/>
+          <rect x="100" y="56" width="60" height="100" fill="none" stroke="currentColor" stroke-width="1"/>
+          <rect x="172" y="56" width="44" height="100" fill="none" stroke="currentColor" stroke-width="1"/>
+          <text x="28" y="195" class="plan-label">FUNCTIONAL</text>
+          <circle cx="60" cy="240" r="18" fill="none" stroke="currentColor" stroke-width="1"/>
+          <circle cx="110" cy="250" r="12" fill="none" stroke="currentColor" stroke-width="1"/>
+          <rect x="150" y="225" width="70" height="14" fill="none" stroke="currentColor" stroke-width="1"/>
+          <text x="262" y="40" class="plan-label">RECOVERY</text>
+          <rect x="262" y="56" width="110" height="50" fill="none" stroke="currentColor" stroke-width="1"/>
+          <text x="262" y="195" class="plan-label">EINGANG</text>
+          <path d="M262 220 L 262 300 L 372 300" fill="none" stroke="currentColor" stroke-width="1"/>
+          <path d="M340 300 A 32 32 0 0 0 340 268" fill="none" stroke="currentColor" stroke-width="1"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- STIMMEN -->
+  <section class="testimonials" id="stimmen">
+    <div class="container">
+      <p class="eyebrow">Stimmen</p>
+      <h2 class="section-title">Was sich messen lässt</h2>
+      <div class="testimonials__grid">
+        <figure class="testimonial">
+          <blockquote>
+            „Ich habe in zehn Jahren Training nie so sauber gehoben wie nach drei
+            Monaten bei Melvin. Endlich ein Plan, der sich anpasst, statt ihn stur
+            durchzuziehen.“
+          </blockquote>
+          <figcaption class="testimonial__name">Markus, 41</figcaption>
+          <div class="stat-chip">
+            <span class="stat-chip__label">Kniebeuge</span>
+            <span class="stat-chip__value">60 → 105 kg / 14 Mon.</span>
+          </div>
+        </figure>
+        <figure class="testimonial">
+          <blockquote>
+            „Kein Hungern, kein Cardio-Marathon — einfach konsequentes
+            Krafttraining und ein Ernährungsrahmen, den ich im Alltag tatsächlich
+            durchhalte.“
+          </blockquote>
+          <figcaption class="testimonial__name">Lea, 34</figcaption>
+          <div class="stat-chip">
+            <span class="stat-chip__label">Körperfett</span>
+            <span class="stat-chip__value">−9 kg / 7 Monate</span>
+          </div>
+        </figure>
+        <figure class="testimonial">
+          <blockquote>
+            „Die Bewegungsanalyse am Anfang hat zwei alte Probleme aufgedeckt, die
+            mir kein Trainer vorher gezeigt hat. Seitdem trainiere ich
+            schmerzfrei.“
+          </blockquote>
+          <figcaption class="testimonial__name">Tobias, 29</figcaption>
+          <div class="stat-chip">
+            <span class="stat-chip__label">Rücken</span>
+            <span class="stat-chip__value">Schmerzfrei seit 9 Mon.</span>
+          </div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUCHEN -->
+  <section class="booking" id="buchen">
+    <div class="container booking__grid">
+      <form class="booking-form" id="bookingForm" novalidate>
+        <div>
+          <p class="eyebrow">Termin buchen</p>
+          <h2 class="section-title">Reserviere deine Trainingszeit</h2>
+        </div>
+
+        <div class="booking-form__fields">
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="age">Alter</label>
+            <input type="number" id="age" name="age" min="14" max="99" inputmode="numeric" required>
+          </div>
+          <div class="field">
+            <label for="email">E-Mail</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="phone">Telefon</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+          </div>
+          <div class="field field--full">
+            <label for="goal">Ziel</label>
+            <select id="goal" name="goal" required>
+              <option value="">Bitte wählen</option>
+              <option>Krafttraining &amp; Muskelaufbau</option>
+              <option>Gewichtsreduktion &amp; Fettabbau</option>
+              <option>Funktionelles Training</option>
+              <option>Athletik &amp; Ausdauer</option>
+              <option>Sonstiges</option>
+            </select>
+          </div>
+          <div class="field field--full">
+            <label for="experience">Trainingserfahrung</label>
+            <textarea id="experience" name="experience" placeholder="z. B. seit 2 Jahren im Gym, Vorerfahrung mit Kniebeuge/Kreuzheben, Verletzungen ..."></textarea>
+          </div>
+        </div>
+
+        <div class="booking-calendar">
+          <h3>Termin wählen</h3>
+          <p class="booking-calendar__hint">
+            Sessions dauern 60 Minuten, buchbar im 30-Minuten-Raster zwischen
+            8:00 und 19:00 Uhr (letzter Start: 18:00 Uhr).
+          </p>
+          <div class="booking-calendar__dates" id="bookingDates" role="listbox" aria-label="Datum wählen"></div>
+          <div class="booking-calendar__times" id="bookingTimes" role="listbox" aria-label="Uhrzeit wählen"></div>
+        </div>
+
+        <p class="booking-summary" id="bookingSummary" aria-live="polite">
+          Noch kein Termin ausgewählt.
+        </p>
+
+        <button type="submit" class="btn btn--large">Anfrage senden</button>
+        <p class="booking-note">
+          „Anfrage senden“ öffnet eine vorausgefüllte E-Mail an
+          mmpersonaltraining@gmail.com — keine automatische Reservierung. Der
+          Termin wird innerhalb von 24 Stunden bestätigt.
+        </p>
+      </form>
+
+      <dl class="booking-side">
+        <div>
+          <dt>E-Mail</dt>
+          <dd><a href="mailto:mmpersonaltraining@gmail.com">mmpersonaltraining@gmail.com</a></dd>
+        </div>
+        <div>
+          <dt>Studio</dt>
+          <dd>WD Space<br>Goerdelerdamm 1, 13627 Berlin</dd>
+        </div>
+        <div>
+          <dt>Erreichbarkeit</dt>
+          <dd>Mo–Sa, 8–19 Uhr, nach Vereinbarung</dd>
+        </div>
+        <div>
+          <dt>Instagram</dt>
+          <dd class="booking-side__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.2" cy="6.8" r="0.6" fill="currentColor" stroke="none"/>
+            </svg>
+            <a href="https://www.instagram.com/trainwithmelvin/" target="_blank" rel="noopener">@trainwithmelvin</a>
+          </dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <a class="brand" href="#top" style="margin-right:0;">
+      <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true" style="width:28px;height:28px;">
+        <path d="M8 38 L8 10 L24 26 L40 10 L40 38" />
+      </svg>
+      <span class="brand__word">M Personal Training</span>
+    </a>
+    <nav aria-label="Footer-Navigation">
+      <a href="#training">Training</a>
+      <a href="#ablauf">Ablauf</a>
+      <a href="#studio">Studio</a>
+      <a href="#buchen">Buchen</a>
+      <a href="https://www.instagram.com/trainwithmelvin/" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+    <div class="site-footer__legal">
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+      <span>© 2026 M Personal Training, Melvin Meyer · Berlin</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Datenschutz — M Personal Training</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script>
+  (function () {
+    var saved = localStorage.getItem("theme");
+    var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    document.documentElement.setAttribute("data-theme", theme);
+  })();
+</script>
+<style>
+  .legal { padding: clamp(4rem, 10vw, 7rem) 0; }
+  .legal h1 { font-family: var(--font-display); font-weight: 800; font-size: clamp(2.2rem, 5vw, 3.4rem); margin-bottom: 2.5rem; }
+  .legal h2 { font-family: var(--font-display); font-weight: 700; font-size: 1.4rem; margin: 2.5rem 0 0.75rem; }
+  .legal p, .legal address { color: var(--ink-muted); max-width: 60ch; font-style: normal; line-height: 1.7; margin-bottom: 0.5rem; }
+  .legal a { color: var(--ink); }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+<header class="site-header" id="top">
+  <div class="bar">
+    <a class="brand" href="index.html">
+      <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true">
+        <path d="M8 38 L8 10 L24 26 L40 10 L40 38" />
+      </svg>
+      <span class="brand__word">M Personal Training<span>Melvin Meyer · Berlin</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Hauptnavigation">
+      <a href="index.html#training">Training</a>
+      <a href="index.html#ablauf">Ablauf</a>
+      <a href="index.html#studio">Studio</a>
+      <a href="index.html#stimmen">Stimmen</a>
+      <a href="index.html#buchen">Buchen</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Hell-/Dunkelmodus umschalten">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
+      <a class="btn btn--small" href="index.html#buchen">Termin buchen</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="legal">
+    <div class="container">
+      <p class="eyebrow">Rechtliches</p>
+      <h1>Datenschutzerklärung</h1>
+
+      <h2>1. Verantwortlicher</h2>
+      <address>
+        Melvin Meyer — M Personal Training<br>
+        Goerdelerdamm 1, 13627 Berlin<br>
+        E-Mail: <a href="mailto:mmpersonaltraining@gmail.com">mmpersonaltraining@gmail.com</a>
+      </address>
+
+      <h2>2. Erhebung und Verarbeitung von Daten</h2>
+      <p>Wenn du das Buchungsformular nutzt, per E-Mail oder über Instagram mit
+      uns in Verbindung trittst, werden deine Angaben (z. B. Name, Alter,
+      Kontaktdaten, Trainingsziel und -erfahrung) zur Bearbeitung deiner Anfrage
+      und zur Terminvereinbarung gespeichert und verarbeitet. Rechtsgrundlage ist
+      Art. 6 Abs. 1 lit. b DSGVO (vorvertragliche Maßnahmen / Vertragsanbahnung).</p>
+      <p>Das Formular auf dieser Seite versendet deine Angaben per E-Mail-Programm
+      an mmpersonaltraining@gmail.com. Es findet keine serverseitige Speicherung
+      durch die Website selbst statt.</p>
+
+      <h2>3. Hosting</h2>
+      <p>Diese Website wird auf Servern eines externen Hosting-Anbieters
+      betrieben. Dabei können technische Zugriffsdaten (z. B. IP-Adresse,
+      Datum und Uhrzeit des Zugriffs) verarbeitet werden, um die Website
+      sicher und stabil bereitzustellen.</p>
+
+      <h2>4. Deine Rechte</h2>
+      <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung und
+      Einschränkung der Verarbeitung deiner personenbezogenen Daten sowie ein
+      Recht auf Datenübertragbarkeit und Widerspruch. Wende dich dazu an die
+      oben genannte Kontaktadresse.</p>
+
+      <h2>5. Beschwerderecht</h2>
+      <p>Du hast das Recht, dich bei einer Datenschutz-Aufsichtsbehörde über
+      die Verarbeitung deiner personenbezogenen Daten zu beschweren.</p>
+
+      <h2>Hinweis</h2>
+      <p>Dies ist eine Platzhalter-Datenschutzerklärung. Bitte vor
+      Veröffentlichung durch eine rechtsgültige, individuell geprüfte Fassung
+      ersetzen — insbesondere falls weitere Cookies, Analyse-Tools oder
+      Buchungs-Dienste eingebunden werden.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <a class="brand" href="index.html" style="margin-right:0;">
+      <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true" style="width:28px;height:28px;">
+        <path d="M8 38 L8 10 L24 26 L40 10 L40 38" />
+      </svg>
+      <span class="brand__word">M Personal Training</span>
+    </a>
+    <nav aria-label="Footer-Navigation">
+      <a href="index.html#training">Training</a>
+      <a href="index.html#ablauf">Ablauf</a>
+      <a href="index.html#studio">Studio</a>
+      <a href="index.html#buchen">Buchen</a>
+      <a href="https://www.instagram.com/trainwithmelvin/" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+    <div class="site-footer__legal">
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+      <span>© 2026 M Personal Training, Melvin Meyer · Berlin</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
